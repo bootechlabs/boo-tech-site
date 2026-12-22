@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact | Boo-Tech</title>
-<meta name="description" content="Get in touch with Boo-Tech about HITRUST readiness, the HITRUST Toolkits, or consulting support.">
+<meta name="description" content="Get in touch with Boo-Tech about the HITRUST Toolkits, GovernedAI, or support with a purchase.">
 <link rel="icon" type="image/png" href="assets/img/Boo-tech-mark-ink.png" media="(prefers-color-scheme: light)">
 <link rel="icon" type="image/png" href="assets/img/Boo-tech-mark-light.png" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,8 +35,28 @@
 
 <section class="page-hero">
   <div class="container">
-    <h1>Contact Us</h1>
-    <p>Questions about a product, implementation support, or HITRUST readiness consulting? Reach out.</p>
+    <h1>Contact Boo-Tech</h1>
+    <p>Questions before you buy, help with a purchase, or not sure which solution fits? Send a message.</p>
+  </div>
+</section>
+
+<section style="padding-bottom:0;">
+  <div class="container" style="max-width:820px;">
+    <div class="grid-3">
+      <div class="card">
+        <h3>Sales</h3>
+        <p>Choosing between e1, i1 and r2, or whether GovernedAI fits. Say which in your message.</p>
+      </div>
+      <div class="card">
+        <h3>Support</h3>
+        <p>Help with a toolkit you bought, such as a download or a billing question. Include your order email.</p>
+      </div>
+      <div class="card">
+        <h3>Documentation</h3>
+        <p>Release notes, licensing and policies are on the <a href="documentation.html">documentation page</a>. Many answers are there.</p>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top:16px;">GovernedAI product and account questions are handled on <a href="https://governedai.co/?utm_source=boo-tech&amp;utm_medium=contact">governedai.co</a>.</p>
   </div>
 </section>
 
@@ -74,6 +94,7 @@
             el.disabled = true;
           });
           successMsg.style.display = 'block';
+          window.location.href = 'contact-thanks.html';
         });
 
         form.addEventListener('submit', function (e) {
