@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://boo-tech.com/</loc><lastmod>2026-09-12</lastmod></url>
-  <url><loc>https://boo-tech.com/hitrust.html</loc><lastmod>2026-10-30</lastmod></url>
-  <url><loc>https://boo-tech.com/about.html</loc><lastmod>2026-09-12</lastmod></url>
-  <url><loc>https://boo-tech.com/contact.html</loc><lastmod>2026-09-12</lastmod></url>
-  <url><loc>https://boo-tech.com/documentation.html</loc><lastmod>2026-09-12</lastmod></url>
+  <url><loc>https://boo-tech.com/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://boo-tech.com/get-assessment-ready.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://boo-tech.com/govern-your-ai.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://boo-tech.com/about.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://boo-tech.com/contact.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://boo-tech.com/documentation.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://boo-tech.com/resources.html</loc><lastmod>2026-09-12</lastmod></url>
   <url><loc>https://boo-tech.com/products/e1.html</loc><lastmod>2026-09-12</lastmod></url>
   <url><loc>https://boo-tech.com/products/i1.html</loc><lastmod>2026-09-12</lastmod></url>
@@ -19,4 +20,8 @@
   <url><loc>https://boo-tech.com/resources/domain-15-incident-management.html</loc><lastmod>2026-09-12</lastmod></url>
   <url><loc>https://boo-tech.com/resources/domain-17-risk-management.html</loc><lastmod>2026-09-12</lastmod></url>
   <url><loc>https://boo-tech.com/resources/domain-19-data-protection-privacy.html</loc><lastmod>2026-09-12</lastmod></url>
+  <url><loc>https://boo-tech.com/privacy.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://boo-tech.com/terms.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://boo-tech.com/license.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://boo-tech.com/refunds.html</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
